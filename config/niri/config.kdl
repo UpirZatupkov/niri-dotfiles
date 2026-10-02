@@ -1,0 +1,19 @@
+// Startup Applications
+spawn-at-startup "noctalia"
+spawn-at-startup "xwayland-satellite"   // если не нужен – удалите
+
+// Общий путь для скриншотов (не влияет на ваши grim-команды, но пусть будет)
+screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
+
+// Подключаем остальные части
+include "./cfg/animation.kdl"
+include "./cfg/autostart.kdl"
+include "./cfg/keybinds.kdl"
+include "./cfg/input.kdl"
+include "./cfg/display.kdl"
+include "./cfg/layout.kdl"
+include "./cfg/rules.kdl"
+include "./cfg/misc.kdl"
+
+// Noctalia – свои настройки (оставляем как есть)
+include "noctalia.kdl"

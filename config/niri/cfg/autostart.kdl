@@ -1,0 +1,4 @@
+// Если вы перенесли spawn-at-startup в config.kdl, этот файл можно оставить пустым.
+// Но оставлю для порядка:
+spawn-at-startup "noctalia"
+spawn-at-startup "xwayland-satellite"

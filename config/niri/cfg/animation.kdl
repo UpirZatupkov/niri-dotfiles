@@ -1,0 +1,21 @@
+animations {
+    window-open {
+        curve "cubic-bezier" 0.250000 0.100000 0.250000 1.000000
+        duration-ms 360
+    }
+    window-close {
+        duration-ms 290
+    }
+    window-movement {
+        duration-ms 310
+    }
+    window-resize {
+        duration-ms 270
+    }
+    workspace-switch {
+        duration-ms 260
+    }
+    overview-open-close {
+        duration-ms 260
+    }
+}
