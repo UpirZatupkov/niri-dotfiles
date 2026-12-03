@@ -1,13 +1,3 @@
-// Общее правило для всех окон с прозрачностью и эффектами
-window-rule {
-    draw-border-with-background false
-    opacity 0.9
-    background-effect {
-        blur true
-        xray true
-    }
-}
-
 // Ваши специфичные правила (переопределяют общие)
 window-rule {
     geometry-corner-radius 20
@@ -31,13 +21,6 @@ window-rule {
     match app-id="steam" title=r#"^notificationtoasts_\d+_desktop$"#
     default-floating-position x=10 y=10 relative-to="bottom-right"
     open-focused false
-}
-window-rule {
-    match app-id="yandex-browser"
-    opacity 1.0
-    background-effect {
-        xray false
-    }
 }
 // Блокировка захвата экрана для менеджеров паролей
 window-rule {
