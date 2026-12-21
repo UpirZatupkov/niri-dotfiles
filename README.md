@@ -22,7 +22,7 @@ niri-dotfiles/
 │   │       ├── misc.kdl
 │   │       └── rules.kdl
 │   ├── fastfetch/             # конфиг fastfetch
-│   ├── ghostty/               # конфиг ghostty (не используется, перешли на kitty)
+│   ├── kitty/                 # конфиг kitty + tema noctalia
 │   └── wallpapers/            # обои
 │
 └── scripts/                   # установочные скрипты
