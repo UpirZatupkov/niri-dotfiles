@@ -5,23 +5,29 @@
 Базовая структура вдохновлена конфигом [noclueatthis](https://github.com/noclueatthis) — оригиналы сохранены в ветке `upstream-noclueatthis`.
 
 ## 📁 Структура
-config/
-├── niri/ # конфиг niri (модульный)
-│ ├── config.kdl
-│ ├── noctalia.kdl
-│ └── cfg/
-│ ├── animation.kdl
-│ ├── autostart.kdl
-│ ├── display.kdl
-│ ├── input.kdl
-│ ├── keybinds.kdl
-│ ├── layout.kdl
-│ ├── misc.kdl
-│ └── rules.kdl
-├── fastfetch/ # конфиг fastfetch
-└── ghostty/ # конфиг ghostty
-
-text
+```text
+niri-dotfiles/
+│
+├── config/
+│   ├── niri/                  # конфиг niri (модульный)
+│   │   ├── config.kdl
+│   │   ├── noctalia.kdl
+│   │   └── cfg/
+│   │       ├── animation.kdl
+│   │       ├── autostart.kdl
+│   │       ├── display.kdl
+│   │       ├── input.kdl
+│   │       ├── keybinds.kdl
+│   │       ├── layout.kdl
+│   │       ├── misc.kdl
+│   │       └── rules.kdl
+│   ├── fastfetch/             # конфиг fastfetch
+│   ├── ghostty/               # конфиг ghostty
+│   └── wallpapers/            # обои
+│
+└── scripts/                   # установочные скрипты
+    └── install.sh
+```
 
 ## ⌨️ Горячие клавиши (шпаргалка)
 
@@ -122,13 +128,19 @@ window-rule {
     match app-id="имя-приложения"
     opacity 1.0
 }
+```
+
 Узнать app-id приложения:
 
-bash
+```bash
 niri msg pick-window   # кликни по окну
-Как быстро убрать прозрачность везде
-Поменяй в rules.kdl первое правило:
+```
 
-kdl
+### Как быстро убрать прозрачность везде
+Поменяй в `rules.kdl` первое правило:
+
+```kdl
 opacity 1.0   // было 0.9
+```
+
 Затем сохрани — niri перезагрузит конфиг автоматически.
