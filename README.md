@@ -1,6 +1,6 @@
 # niri-dotfiles
 
-Мои конфиги для [niri](https://github.com/YaLTeR/niri) + [Noctalia](https://github.com/noctalia-dev/noctalia-shell) + fastfetch + ghostty.
+Мои конфиги для [niri](https://github.com/YaLTeR/niri) + [Noctalia](https://github.com/noctalia-dev/noctalia-shell) + fastfetch + kitty.
 
 Базовая структура вдохновлена конфигом [noclueatthis](https://github.com/noclueatthis) — оригиналы сохранены в ветке `upstream-noclueatthis`.
 
@@ -22,7 +22,7 @@ niri-dotfiles/
 │   │       ├── misc.kdl
 │   │       └── rules.kdl
 │   ├── fastfetch/             # конфиг fastfetch
-│   ├── ghostty/               # конфиг ghostty
+│   ├── ghostty/               # конфиг ghostty (не используется, перешли на kitty)
 │   └── wallpapers/            # обои
 │
 └── scripts/                   # установочные скрипты
@@ -36,7 +36,7 @@ niri-dotfiles/
 ### 🖥️ Приложения и оболочка
 | Клавиши | Действие |
 |---------|----------|
-| `Mod+Return` | Открыть терминал (Ghostty) |
+| `Mod+Return` | Открыть терминал (Kitty) |
 | `Mod+E` | Файловый менеджер (Nautilus) |
 | `Mod+R` | Лаунчер приложений (Noctalia) |
 | `Mod+Shift+R` | Выбор обоев (Noctalia) |
@@ -117,7 +117,6 @@ niri-dotfiles/
 ### Исключения (полностью непрозрачные)
 - **Яндекс.Браузер** (`app-id="yandex-browser"`) — `opacity 1.0`, чтобы видео не просвечивало фон
 - **Noctalia Settings** — плавающее окно 1080×920
-- **Ghostty** — ширина 1120px, высота на весь экран (чтобы fastfetch не съезжал)
 - **Steam** — плавающее окно, уведомления в правом нижнем углу
 
 ### Как поменять прозрачность конкретному приложению
