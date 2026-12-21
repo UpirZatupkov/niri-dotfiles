@@ -145,6 +145,10 @@ binds {
     Mod+W                               { toggle-column-tabbed-display; }
     Mod+M                               { maximize-window-to-edges; }
 
+    // ─── Edgepad ───
+    // Аварийно остановить/запустить edgepad.service + уведомление
+    Mod+Shift+M                         allow-when-locked=true { spawn-sh "if systemctl --user is-active --quiet edgepad.service; then systemctl --user stop edgepad.service; notify-send -a Niri -u normal -i input-touchpad 'Edgepad' 'Выключен — жесты тачпада не работают'; else systemctl --user start edgepad.service; notify-send -a Niri -u normal -i input-touchpad 'Edgepad' 'Включён — жесты тачпада работают'; fi"; }
+
     // ─── Emergency Escape Key ───
     // Use this when a fullscreen app blocks your keybinds.
     // It disables any active keyboard shortcut inhibitor, restoring control.
